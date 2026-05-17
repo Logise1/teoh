@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>∞ Continuum Jazz ∞</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background" id="bg"></div>
+    
+    <div class="glass-container" id="mainUI">
+        <h1>Continuum Jazz</h1>
+        <p>Música infinita matemática. Descubre qué depara el universo musical de fondo. Todo 100% sintetizado.</p>
+        
+        <div class="status-panel">
+            <div class="time-display" id="timeDisplay">00:00:00</div>
+            <div class="chord-display" id="currentChord">--</div>
+            <div class="energy-display" id="currentEnergy">🌙</div>
+        </div>
+
+        <button id="playBtn" class="play-btn">
+            <span class="btn-text">Iniciar Sincronización</span>
+        </button>
+        
+        <div style="display: flex; gap: 15px; justify-content: center; margin-top: 1.5rem;">
+            <button id="zenBtn" class="play-btn zen-btn" style="display: none; flex: 1; background: linear-gradient(45deg, #33ccff, #9933ff); padding: 1rem;">
+                <span class="btn-text">👁️ Zen Mode</span>
+            </button>
+            <a href="schedule.html" class="play-btn" style="flex: 1; text-decoration: none; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.1); padding: 1rem;">
+                <span class="btn-text" style="color: white">📅 Previsiones</span>
+            </a>
+        </div>
+
+        <!-- Panel de Viaje en el Tiempo -->
+        <div class="time-travel-panel" style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 16px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); align-items: center; justify-content: center;">
+            <label style="font-size: 0.85rem; color: rgba(255,255,255,0.6); font-weight: 500; letter-spacing: 0.5px; display: flex; align-items: center; gap: 5px;">
+                <span>⏰ Viajar en el Tiempo (Escuchar otras horas):</span>
+            </label>
+            <div style="display: flex; gap: 10px; align-items: center; justify-content: center; width: 100%;">
+                <input type="time" id="timeTravelInput" style="background: rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.15); color: white; padding: 8px 12px; border-radius: 20px; font-family: 'Outfit', sans-serif; font-size: 0.9rem; outline: none; transition: border-color 0.3s; text-align: center; width: 120px;">
+                <button id="timeTravelBtn" class="play-btn" style="padding: 8px 20px; font-size: 0.9rem; margin: 0; background: linear-gradient(45deg, #ff9933, #ff3366); box-shadow: 0 4px 10px rgba(255, 51, 102, 0.2); border-radius: 20px; border: none; cursor: pointer; color: white;">Viajar</button>
+                <button id="resetTimeBtn" class="play-btn" style="padding: 8px 20px; font-size: 0.9rem; margin: 0; background: rgba(255,255,255,0.1); border-radius: 20px; display: none; color: white; border: none; cursor: pointer;">Reset</button>
+            </div>
+        </div>
+
+        <div class="timeline-container">
+            <canvas id="timelineCanvas"></canvas>
+            <div class="timeline-playhead"></div>
+        </div>
+        
+        <div class="visualizer" id="visualizer"></div>
+    </div>
+    
+    <div id="zenClock" class="zen-clock"></div>
+
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

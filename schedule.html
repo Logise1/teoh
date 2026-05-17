@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continuum Jazz - Previsiones del Universo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="schedule.css">
+</head>
+<body>
+    <div class="background" id="bg" style="animation: rotateBg 200s linear infinite;"></div>
+    
+    <div class="glass-container schedule-container">
+        <h1>Previsiones Matemáticas</h1>
+        <p>El universo musical está precalculado de forma determinista. Así sonarán los próximos minutos en todo el planeta.</p>
+        
+        <a href="index.html" class="play-btn" style="text-decoration: none; display: inline-flex; justify-content: center; align-items: center; background: rgba(255,255,255,0.1); margin-bottom: 2rem;">
+            <span class="btn-text">⬅️ Volver a la Música</span>
+        </a>
+        
+        <div id="scheduleList" class="schedule-list">
+            <!-- Cargando previsiones... -->
+        </div>
+    </div>
+
+    <script src="engine.js"></script>
+    <script src="schedule.js"></script>
+</body>
+</html>
